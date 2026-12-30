@@ -1,0 +1,11 @@
+{
+  "preferred_language": "auto",
+  "auto_language_detect": true,
+  "voice_gender": "default",
+  "custom_tts_voice": "",
+  "hud_size": "default",
+  "hud_label_lang": "en",
+  "hud_opacity": 96,
+  "hud_x": null,
+  "hud_y": null
+}

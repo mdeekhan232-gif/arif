@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS2-OS Floating HUD",
+  "description": "macOS Dynamic Island-inspired floating HUD for JARVIS2-OS with Bengali, English, and Banglish voice interaction, Gemini TTS, bilingual settings, and downloadable Python upgrade package.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
